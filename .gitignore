@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.db-*
+database/*.db
+database/*.db-*
+Backups/
+.venv/
+.pytest_cache/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+.env.*
+!.env.example
+*.log
+logs/
+# Local source-integrity audit records are kept out of the public repository.
+docs/movie-night-source-hashes.json
+docs/source-verification.json

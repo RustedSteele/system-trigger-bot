@@ -1,0 +1,5 @@
+{
+  "database_path": "database/system_trigger.db",
+  "entries_per_page": 40,
+  "card_layout": "rows"
+}
